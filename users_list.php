@@ -88,7 +88,7 @@ $result = $conn->query($sql);
         <tr>
             <th>Matric</th>
             <th>Name</th>
-            <th>AccessLevel</th>
+            <th>Access Level</th>
             <th class="center-column">Action</th>
         </tr>
         <?php while($row = $result->fetch_assoc()) { ?>
